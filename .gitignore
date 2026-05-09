@@ -1,0 +1,12 @@
+# PHP / web project ignores
+vendor/
+node_modules/
+.env
+.DS_Store
+*.log
+*.cache
+*.zip
+*.tar.gz
+.idea/
+.vscode/
+Thumbs.db
