@@ -1,4 +1,4 @@
-# Darine – Perfume Website · Checkout Page
+﻿# Darine – Perfume Website · Checkout Page
 
 ## 📁 Project Structure
 
@@ -66,7 +66,7 @@ CREATE TABLE orders (
   last_name  VARCHAR(100),
   address    TEXT,
   city       VARCHAR(100),
-  state      VARCHAR(100),
+  state       VARCHAR(100),
   zip        VARCHAR(20),
   card_last4 VARCHAR(4),
   subtotal   DECIMAL(10,2),
